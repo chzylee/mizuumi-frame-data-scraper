@@ -312,7 +312,7 @@
       ]
     },
     {
-      "input": "214C~X",
+      "input": "214C",
       "image": "https://wiki.gbl.gg/images/thumb/c/cc/MB_FHime_214C.png/175px-MB_FHime_214C.png",
       "first_active": "3+5",
       "active": "8",
@@ -321,15 +321,7 @@
       "proration": "100%",
       "guard": "LH",
       "invuln": "Full 5-15",
-      "alts": [
-        "214C~A",
-        "214C~B",
-        "214C~C",
-        "214CX",
-        "214CA",
-        "214CB",
-        "214CC"
-      ]
+      "alts": []
     },
     {
       "input": "22A/B",
