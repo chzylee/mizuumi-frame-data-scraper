@@ -184,7 +184,7 @@
     },
     {
       "input": "236A",
-      "image": "https://wiki.gbl.gg/images/thumb/1/1f/Cpciel236a-1.png/175px-Cpciel236a-1.png",
+      "image": "https://mizuumi.wiki/images/f/fc/Cpciel236a_followup_combined.png",
       "first_active": "12",
       "active": "3 (8) 3",
       "recovery": "34",
@@ -196,7 +196,7 @@
     },
     {
       "input": "236[A]",
-      "image": "https://wiki.gbl.gg/images/thumb/c/ca/Fpciel-3C.png/158px-Fpciel-3C.png",
+      "image": "https://mizuumi.wiki/images/6/66/Cpciel236a_BE_combined.png",
       "first_active": "12",
       "active": "3 (19) 4",
       "recovery": "29",
@@ -208,7 +208,7 @@
     },
     {
       "input": "236B",
-      "image": "https://wiki.gbl.gg/images/thumb/f/f4/MBCPCiel236XA.png/162px-MBCPCiel236XA.png",
+      "image": "https://wiki.gbl.gg/images/thumb/c/cc/Cpciel236b-1.png/175px-Cpciel236b-1.png",
       "first_active": "-",
       "active": "-",
       "recovery": "46",
@@ -220,7 +220,7 @@
     },
     {
       "input": "236B~A",
-      "image": "https://wiki.gbl.gg/images/thumb/c/cc/Cpciel236b-1.png/175px-Cpciel236b-1.png",
+      "image": "https://wiki.gbl.gg/images/thumb/8/81/Cpciel236b-2.png/175px-Cpciel236b-2.png",
       "first_active": "23",
       "active": "4",
       "recovery": "30",
@@ -234,7 +234,7 @@
     },
     {
       "input": "236B~B",
-      "image": "https://wiki.gbl.gg/images/thumb/8/81/Cpciel236b-2.png/175px-Cpciel236b-2.png",
+      "image": "https://wiki.gbl.gg/images/thumb/d/da/Cpciel236b-3.png/175px-Cpciel236b-3.png",
       "first_active": "19",
       "active": "6",
       "recovery": "39",
@@ -248,7 +248,7 @@
     },
     {
       "input": "236B~C",
-      "image": "https://wiki.gbl.gg/images/thumb/d/da/Cpciel236b-3.png/175px-Cpciel236b-3.png",
+      "image": "https://mizuumi.wiki/images/c/ca/Fpciel-3C.png?20201016090844",
       "first_active": "9",
       "active": "4",
       "recovery": "30",
